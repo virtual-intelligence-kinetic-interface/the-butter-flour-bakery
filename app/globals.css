@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-hand: "Caveat", cursive;
+
+  --color-buttercream: #F9E7B3;
+  --color-rustic-brown: #8B5A2B;
+  --color-soft-pink: #FFD9D9;
+  --color-cream: #FFF5E6;
+  --color-chocolate: #4A2512;
+  --color-paper: #FEF7E6;
+  --color-ink: #3E2A1F;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.handwritten {
+  font-family: var(--font-hand);
+}
+
+/* Custom scrollbar for a rustic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rustic-brown);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-chocolate);
+}
+
+.glass-card {
+  background: rgba(255, 245, 230, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(139, 90, 43, 0.1);
+}
